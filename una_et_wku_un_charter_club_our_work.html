@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work | UNA-ET Wolkite University UN Charter Club</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            unNavy: '#0B2D56',
+            unNavyDark: '#071E3A',
+            unBlue: '#009EDB',
+            unBlueDark: '#007EB0',
+            iceGray: '#F4F8FB',
+            slateBody: '#2D3748',
+            orangeActivism: '#E87722'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            'card': '0 4px 20px -2px rgba(11, 45, 86, 0.06), 0 2px 6px -1px rgba(11, 45, 86, 0.04)',
+            'card-hover': '0 12px 28px -4px rgba(11, 45, 86, 0.12), 0 4px 10px -2px rgba(11, 45, 86, 0.06)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .hero-pattern {
+      background-image:
+        radial-gradient(circle at 85% 20%, rgba(0, 158, 219, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(0, 158, 219, 0.14) 0%, transparent 40%);
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(4px);
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeInUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-slateBody antialiased selection:bg-unBlue selection:text-white">
+
+  <!-- 1. Top Utility Bar -->
+  <div class="bg-unNavyDark text-slate-200 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2 truncate">
+        <span class="inline-block w-2 h-2 rounded-full bg-unBlue shrink-0"></span>
+        <span class="font-medium tracking-wide truncate">UNA-Ethiopia Affiliate &bull; WFUNA Member</span>
+      </div>
+      <div class="flex items-center gap-4 shrink-0">
+        <a href="mailto:infounaet_wku@gmail.com" class="hidden sm:inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <svg class="w-3.5 h-3.5 text-unBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          infounaet_wku@gmail.com
+        </a>
+        <a href="https://t.me/unaet_wku" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-unBlue transition-colors font-medium">
+          <svg class="w-3.5 h-3.5 text-unBlue" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          @unaet_wku
+        </a>
+        <a href="https://web.facebook.com/p/UNA-Et-Wolkite-University-chapter-100091544940861/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Page" class="inline-flex items-center hover:text-unBlue transition-colors">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo Mark -->
+      <a href="#home" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-unNavy flex items-center justify-center text-white shadow-sm group-hover:bg-unBlue transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            <path d="M3.5 9h17M3.5 15h17M12 3v18"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-unNavy text-sm sm:text-base tracking-tight">WKU UN Charter Club</div>
+          <div class="text-[11px] sm:text-xs font-semibold text-unBlue tracking-wide uppercase">UNA-Ethiopia Chapter</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#our-work" class="text-unNavy font-semibold border-b-2 border-unBlue pb-0.5 hover:text-unBlue transition-colors">Our Work</a>
+        <a href="#flagships" class="hover:text-unBlue transition-colors">Flagships</a>
+        <a href="#teams" class="hover:text-unBlue transition-colors">Teams</a>
+        <a href="#roadmap" class="hover:text-unBlue transition-colors">2027 Roadmap</a>
+        <a href="#highlights" class="hover:text-unBlue transition-colors">Highlights</a>
+        <a href="#contact" class="hover:text-unBlue transition-colors">Contact</a>
+        <a href="https://forms.gle/ZBusedcuMBcLi3ho8" target="_blank" rel="noopener noreferrer"
+           class="ml-2 inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-unBlue text-white font-semibold hover:bg-unBlueDark transition-colors shadow-sm">
+          Join Us
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobileMenuBtn" aria-label="Toggle navigation" class="lg:hidden p-2 rounded-lg text-unNavy hover:bg-iceGray transition-colors">
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#our-work" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-unNavy bg-iceGray">Our Work</a>
+      <a href="#flagships" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-iceGray">Flagships</a>
+      <a href="#teams" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-iceGray">Teams</a>
+      <a href="#roadmap" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-iceGray">2027 Roadmap</a>
+      <a href="#highlights" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-iceGray">Highlights</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-iceGray">Contact</a>
+      <a href="https://forms.gle/ZBusedcuMBcLi3ho8" target="_blank" rel="noopener noreferrer"
+         class="mobile-link block mt-2 text-center px-4 py-3 rounded-lg text-sm font-semibold bg-unBlue text-white hover:bg-unBlueDark">
+        Join Us
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Hero Banner -->
+    <section id="home" class="relative bg-unNavy hero-pattern text-white overflow-hidden">
+      <svg class="hidden md:block absolute -right-24 -bottom-24 w-[480px] h-[480px] text-white/[0.04] pointer-events-none" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"/>
+        <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+        <path d="M2 12h20M4.2 7h15.6M4.2 17h15.6"/>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <!-- Breadcrumb -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs sm:text-sm text-sky-200/90 font-medium mb-5">
+          <a href="#home" class="hover:text-white transition-colors">Home</a>
+          <span class="text-white/40">/</span>
+          <span class="text-white">Our Work</span>
+        </nav>
+
+        <div class="max-w-3xl">
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] leading-[1.12] tracking-tight text-white">
+            Turning Global Commitments into Local Action
+          </h1>
+          <p class="mt-5 text-base sm:text-lg lg:text-xl text-slate-200 leading-relaxed max-w-2xl">
+            The Wolkite University chapter of the United Nations Association of Ethiopia (UNA-Ethiopia), empowering students to lead diplomacy, advocacy, and community impact.
+          </p>
+          <p class="mt-3 text-sm sm:text-base font-semibold text-sky-200 tracking-wide">
+            Inform. Inspire. Engage. &nbsp;|&nbsp; Learn. Lead. Act for the Global Goals.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="https://forms.gle/ZBusedcuMBcLi3ho8" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-unBlue text-white font-semibold text-sm sm:text-base hover:bg-unBlueDark transition-all shadow-md">
+              Register / Join Us
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+            </a>
+            <a href="#roadmap"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-white/10 text-white border border-white/25 font-semibold text-sm sm:text-base hover:bg-white hover:text-unNavy transition-all">
+              Explore 2027 Plan
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Quick Recurring Rhythm Strip -->
+    <section class="bg-unNavyDark text-white py-10 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+          <div class="pt-4 sm:pt-0 sm:px-4 first:pt-0 first:sm:pl-0">
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-1">Weekly</div>
+            <div class="font-display font-bold text-lg">Debate &amp; MUN</div>
+            <p class="text-xs text-slate-300 mt-1">Structured motions, rules of procedure, and public speaking drills.</p>
+          </div>
+          <div class="pt-4 sm:pt-0 sm:px-6">
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-1">Every Saturday</div>
+            <div class="font-display font-bold text-lg">Stay Healthy Aerobics</div>
+            <p class="text-xs text-slate-300 mt-1">Morning campus sports and wellness session advancing SDG 3.</p>
+          </div>
+          <div class="pt-4 sm:pt-0 sm:px-6">
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-1">Biweekly</div>
+            <div class="font-display font-bold text-lg">Dawn Book Club</div>
+            <p class="text-xs text-slate-300 mt-1">Peer reading and discussion on leadership titles like Atomic Habits.</p>
+          </div>
+          <div class="pt-4 sm:pt-0 sm:px-6">
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-1">Monthly</div>
+            <div class="font-display font-bold text-lg">SDG &amp; Social Nights</div>
+            <p class="text-xs text-slate-300 mt-1">SDG of the Month spotlight plus alternating Movie &amp; Trivia Nights.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Three Core Strategic Pillars -->
+    <section id="our-work" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Our Mandate</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+            Three Core Strategic Pillars
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Aligned directly with UNA-Ethiopia (unaet.org/our-work/), our 2027 operational plan converts global commitments into sustained campus impact.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Pillar 1 -->
+          <article class="group bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-iceGray text-unBlue flex items-center justify-center mb-6 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/>
+              </svg>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-2">Pillar 01</div>
+            <h3 class="font-display font-bold text-xl text-unNavy leading-snug mb-3">
+              Program Implementation &amp; National Initiatives
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+              12-month SDG series, Women’s Day (Mar 8), Health &amp; Earth Days (Apr), Environment &amp; Hate Speech webinars (Jun), Peace Day (Sep), Orange the World (Nov–Dec), and the Inclusion Walk (Dec).
+            </p>
+            <button onclick="openModal('pillar1')" class="inline-flex items-center gap-2 text-sm font-semibold text-unBlue hover:text-unNavy transition-colors mt-auto">
+              View pillar details
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="group bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-iceGray text-unBlue flex items-center justify-center mb-6 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+              </svg>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-2">Pillar 02</div>
+            <h3 class="font-display font-bold text-xl text-unNavy leading-snug mb-3">
+              Oversight &amp; Support to Youth Chapters
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+              9-team governance model, February &amp; September recruitment drives, Saturday wellness, biweekly Dawn Book Club, and the July–August Online Break Series.
+            </p>
+            <button onclick="openModal('pillar2')" class="inline-flex items-center gap-2 text-sm font-semibold text-unBlue hover:text-unNavy transition-colors mt-auto">
+              View pillar details
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="group bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-iceGray text-unBlue flex items-center justify-center mb-6 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"/>
+              </svg>
+            </div>
+            <div class="text-xs font-bold uppercase tracking-wider text-unBlue mb-2">Pillar 03</div>
+            <h3 class="font-display font-bold text-xl text-unNavy leading-snug mb-3">
+              UN Agency Liaison &amp; Strategic Partnerships
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+              UNA-ET national alignment, 1-page partner-club MoUs, sponsor visibility via ‘Meet Our Sponsor’, and an educational May UN office visit.
+            </p>
+            <button onclick="openModal('pillar3')" class="inline-flex items-center gap-2 text-sm font-semibold text-unBlue hover:text-unNavy transition-colors mt-auto">
+              View pillar details
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Three Flagship Programmes Pipeline -->
+    <section id="flagships" class="py-16 sm:py-24 bg-iceGray border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 sm:mb-14">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Campus Pipelines</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+            Three Flagship Programmes
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Our annual calendar creates a structured campus preparation pipeline for UNA-Ethiopia’s three national flagship programmes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Flagship 1: MUN -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="h-2 bg-unNavy"></div>
+            <div class="p-7 flex flex-col flex-grow">
+              <span class="self-start inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-unBlue mb-4">
+                Diplomacy &amp; Negotiation
+              </span>
+              <h3 class="font-display font-bold text-xl text-unNavy mb-3">
+                National Model United Nations Conference
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+                Weekly drills &rarr; March training &rarr; May internal simulation &rarr; November Joint MUN conference.
+              </p>
+              <button onclick="openModal('flagshipMun')" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-lg border border-unNavy text-unNavy font-semibold text-sm hover:bg-unNavy hover:text-white transition-colors">
+                Explore pipeline
+              </button>
+            </div>
+          </div>
+
+          <!-- Flagship 2: Youth Voice 4 Change -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="h-2 bg-unBlue"></div>
+            <div class="p-7 flex flex-col flex-grow">
+              <span class="self-start inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-unBlue mb-4">
+                Civic Engagement
+              </span>
+              <h3 class="font-display font-bold text-xl text-unNavy mb-3">
+                Youth Voice 4 Change
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+                June civic tech &amp; media literacy webinars, August ‘The Table’ dialogue, and September Peace &amp; UNGA discussion.
+              </p>
+              <button onclick="openModal('flagshipYv4c')" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-lg border border-unNavy text-unNavy font-semibold text-sm hover:bg-unNavy hover:text-white transition-colors">
+                Explore pipeline
+              </button>
+            </div>
+          </div>
+
+          <!-- Flagship 3: AUNYD -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-card hover:shadow-card-hover transition-all flex flex-col">
+            <div class="h-2 bg-orangeActivism"></div>
+            <div class="p-7 flex flex-col flex-grow">
+              <span class="self-start inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-orange-50 text-orangeActivism mb-4">
+                Global Representation
+              </span>
+              <h3 class="font-display font-bold text-xl text-unNavy mb-3">
+                African UN Youth Delegates Program (AUNYD)
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+                Aug 12 &amp; Oct 24 info briefings plus April Research Methods, July Digital Literacy, and August Career Masterclass prep track.
+              </p>
+              <button onclick="openModal('flagshipAunyd')" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-lg border border-unNavy text-unNavy font-semibold text-sm hover:bg-unNavy hover:text-white transition-colors">
+                Explore pipeline
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Filterable 9 Operational Teams Directory -->
+    <section id="teams" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Governance Structure</span>
+            <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+              The 9 Operational Teams
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Every active member joins a specialized team to turn ideas into documented campus impact.
+            </p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div id="teamFilters" class="flex flex-wrap gap-2">
+            <button data-filter="all" class="team-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-unNavy text-white transition-colors">All (9)</button>
+            <button data-filter="programs" class="team-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-iceGray text-slate-700 hover:bg-slate-200 transition-colors">Program Teams</button>
+            <button data-filter="operations" class="team-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-iceGray text-slate-700 hover:bg-slate-200 transition-colors">Operations &amp; Growth</button>
+          </div>
+        </div>
+
+        <div id="teamsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Tabbed 2027 Quarterly Implementation Roadmap -->
+    <section id="roadmap" class="py-16 sm:py-24 bg-iceGray border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Annual Plan</span>
+            <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+              2027 Quarterly Implementation Roadmap
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-slate-600">
+              In-person activities pause automatically during provisional exam weeks (late Jan &amp; Jun) and transition online during the Jul–Aug long break.
+            </p>
+          </div>
+
+          <!-- Quarter Tabs -->
+          <div id="quarterTabs" class="inline-flex bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm self-start">
+            <button data-quarter="Q1" class="quarter-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-unNavy text-white transition-colors">Q1</button>
+            <button data-quarter="Q2" class="quarter-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-unNavy transition-colors">Q2</button>
+            <button data-quarter="Q3" class="quarter-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-unNavy transition-colors">Q3</button>
+            <button data-quarter="Q4" class="quarter-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:text-unNavy transition-colors">Q4</button>
+          </div>
+        </div>
+
+        <div id="quarterContent" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Recent Chapter Highlights (Facebook Page Showcase) -->
+    <section id="highlights" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Campus Life &amp; Community</span>
+            <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+              Recent Chapter Highlights
+            </h2>
+            <p class="mt-3 text-base text-slate-600">
+              Snapshots of our campus hall sessions, speaker presentations, group photos, and UN/SDG awareness campaigns shared on our official Facebook page.
+            </p>
+          </div>
+          <a href="https://web.facebook.com/p/UNA-Et-Wolkite-University-chapter-100091544940861/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-unNavy text-unNavy font-semibold text-sm hover:bg-unNavy hover:text-white transition-colors self-start">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            View Full Facebook Page
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <div class="rounded-2xl border border-slate-200 overflow-hidden bg-iceGray shadow-card hover:shadow-card-hover transition-all">
+            <div class="h-44 bg-gradient-to-br from-unNavy to-unBlue p-6 flex flex-col justify-end text-white">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-200 mb-1">Campus Events</span>
+              <h3 class="font-display font-bold text-xl">Campus Hall Sessions &amp; Panels</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Interactive student gatherings inside Wolkite University halls covering diplomacy, leadership, and global youth priorities.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 overflow-hidden bg-iceGray shadow-card hover:shadow-card-hover transition-all">
+            <div class="h-44 bg-gradient-to-br from-unBlueDark to-unNavy p-6 flex flex-col justify-end text-white">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-200 mb-1">Capacity Building</span>
+              <h3 class="font-display font-bold text-xl">Speaker Presentations &amp; Trainings</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Guest lecturers, peer trainers, and executive workshops equipping delegates with public speaking and resolution skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 overflow-hidden bg-iceGray shadow-card hover:shadow-card-hover transition-all">
+            <div class="h-44 bg-gradient-to-br from-unNavyDark via-unNavy to-orangeActivism/90 p-6 flex flex-col justify-end text-white">
+              <span class="text-xs font-bold uppercase tracking-wider text-orange-100 mb-1">Advocacy &amp; Unity</span>
+              <h3 class="font-display font-bold text-xl">Group Photos &amp; SDG Campaigns</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Community photo recaps celebrating active WKU chapter members, UN Day banners, and collaborative SDG awareness drives.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Get Involved / Contact & Partnerships -->
+    <section id="contact" class="py-16 sm:py-24 bg-iceGray border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-unBlue">Get Involved</span>
+          <h2 class="mt-2 font-display font-bold text-2xl sm:text-4xl text-unNavy tracking-tight">
+            Contact &amp; Partnerships
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            Connect directly through our official channels or send an inquiry for collaborations, sponsorships, and student membership.
+          </p>
+        </div>
+
+        <!-- 4 Live Channel Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+          <a href="https://forms.gle/ZBusedcuMBcLi3ho8" target="_blank" rel="noopener noreferrer"
+             class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card hover:border-unBlue hover:shadow-card-hover transition-all group">
+            <div class="w-10 h-10 rounded-lg bg-unBlue/10 text-unBlue flex items-center justify-center mb-4 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            </div>
+            <div class="font-display font-bold text-unNavy mb-1">Registration Form</div>
+            <p class="text-xs text-slate-500 truncate">forms.gle/ZBusedcuMBcLi3ho8</p>
+          </a>
+
+          <a href="https://t.me/unaet_wku" target="_blank" rel="noopener noreferrer"
+             class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card hover:border-unBlue hover:shadow-card-hover transition-all group">
+            <div class="w-10 h-10 rounded-lg bg-unBlue/10 text-unBlue flex items-center justify-center mb-4 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </div>
+            <div class="font-display font-bold text-unNavy mb-1">Telegram Channel</div>
+            <p class="text-xs text-slate-500">@unaet_wku</p>
+          </a>
+
+          <a href="https://web.facebook.com/p/UNA-Et-Wolkite-University-chapter-100091544940861/" target="_blank" rel="noopener noreferrer"
+             class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card hover:border-unBlue hover:shadow-card-hover transition-all group">
+            <div class="w-10 h-10 rounded-lg bg-unBlue/10 text-unBlue flex items-center justify-center mb-4 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div class="font-display font-bold text-unNavy mb-1">Facebook Page</div>
+            <p class="text-xs text-slate-500">UNA-Et Wolkite University</p>
+          </a>
+
+          <a href="mailto:infounaet_wku@gmail.com"
+             class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card hover:border-unBlue hover:shadow-card-hover transition-all group">
+            <div class="w-10 h-10 rounded-lg bg-unBlue/10 text-unBlue flex items-center justify-center mb-4 group-hover:bg-unBlue group-hover:text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div class="font-display font-bold text-unNavy mb-1">Official Email</div>
+            <p class="text-xs text-slate-500 truncate">infounaet_wku@gmail.com</p>
+          </a>
+        </div>
+
+        <!-- Client-Side Inquiry Form -->
+        <div class="bg-unNavy rounded-3xl overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-2">
+          <div class="p-8 sm:p-12 lg:p-14 flex flex-col justify-center text-white">
+            <span class="text-xs font-bold uppercase tracking-widest text-unBlue mb-3">Collaborate With Us</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl leading-tight mb-4">
+              Partner, Sponsor, or Volunteer
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+              Whether you are a WKU student ready to build diplomacy skills, a partner club drafting an MoU, or a sponsor supporting youth leadership, send us a message below.
+            </p>
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 rounded-full bg-unBlue/20 text-unBlue flex items-center justify-center shrink-0">✓</span>
+                Main student recruitment drives in February &amp; September
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 rounded-full bg-unBlue/20 text-unBlue flex items-center justify-center shrink-0">✓</span>
+                1-page MoUs for joint inter-club events &amp; conferences
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 rounded-full bg-unBlue/20 text-unBlue flex items-center justify-center shrink-0">✓</span>
+                ‘Meet Our Sponsor’ spotlights for partner visibility
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-white p-8 sm:p-12 lg:p-14">
+            <h4 class="font-display font-bold text-xl text-unNavy mb-1">Send an Inquiry</h4>
+            <p class="text-xs sm:text-sm text-slate-600 mb-6">Fill out this form and our Executive Committee will follow up.</p>
+
+            <form id="joinForm" class="space-y-4">
+              <div>
+                <label for="fullName" class="block text-xs font-semibold text-unNavy uppercase tracking-wider mb-1">Full Name</label>
+                <input id="fullName" type="text" required placeholder="Your full name"
+                  class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-iceGray/50 text-sm focus:outline-none focus:ring-2 focus:ring-unBlue focus:border-transparent" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-unNavy uppercase tracking-wider mb-1">Email</label>
+                  <input id="email" type="email" required placeholder="you@example.com"
+                    class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-iceGray/50 text-sm focus:outline-none focus:ring-2 focus:ring-unBlue focus:border-transparent" />
+                </div>
+                <div>
+                  <label for="role" class="block text-xs font-semibold text-unNavy uppercase tracking-wider mb-1">I am a...</label>
+                  <select id="role"
+                    class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-iceGray/50 text-sm focus:outline-none focus:ring-2 focus:ring-unBlue focus:border-transparent">
+                    <option>WKU Student</option>
+                    <option>Partner Club Representative</option>
+                    <option>Potential Sponsor / Donor</option>
+                    <option>University Staff / Faculty</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="message" class="block text-xs font-semibold text-unNavy uppercase tracking-wider mb-1">Message / Preferred Team</label>
+                <textarea id="message" rows="3" required placeholder="Tell us which team interests you or how you would like to collaborate..."
+                  class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-iceGray/50 text-sm focus:outline-none focus:ring-2 focus:ring-unBlue focus:border-transparent"></textarea>
+              </div>
+              <button type="submit"
+                class="w-full py-3 rounded-lg bg-unBlue text-white font-semibold text-sm hover:bg-unBlueDark transition-colors shadow-sm">
+                Submit Inquiry
+              </button>
+            </form>
+
+            <div id="formSuccess" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm animate-fade-in">
+              <div class="font-bold mb-0.5">Message received!</div>
+              <p>Thank you for reaching out. You can also email us directly at <a href="mailto:infounaet_wku@gmail.com" class="underline font-medium">infounaet_wku@gmail.com</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Institutional Dark Navy Footer -->
+  <footer class="bg-unNavyDark text-slate-300 pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-full bg-unBlue flex items-center justify-center text-white">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.5 9h17M3.5 15h17"/>
+              </svg>
+            </div>
+            <div>
+              <div class="font-display font-bold text-white text-sm">UNA-ET Wolkite University</div>
+              <div class="text-[11px] text-unBlue uppercase tracking-wider font-semibold">UN Charter Club</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-xs">
+            Inform. Inspire. Engage. | Learn. Lead. Act for the Global Goals.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#our-work" class="hover:text-unBlue transition-colors">Our Work &amp; Pillars</a></li>
+            <li><a href="#flagships" class="hover:text-unBlue transition-colors">Flagship Programmes</a></li>
+            <li><a href="#teams" class="hover:text-unBlue transition-colors">9 Operational Teams</a></li>
+            <li><a href="#roadmap" class="hover:text-unBlue transition-colors">2027 Roadmap</a></li>
+            <li><a href="#highlights" class="hover:text-unBlue transition-colors">Chapter Highlights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Connect</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="https://forms.gle/ZBusedcuMBcLi3ho8" target="_blank" rel="noopener noreferrer" class="hover:text-unBlue transition-colors">Join / Registration Form</a></li>
+            <li><a href="https://t.me/unaet_wku" target="_blank" rel="noopener noreferrer" class="hover:text-unBlue transition-colors">Telegram (@unaet_wku)</a></li>
+            <li><a href="https://web.facebook.com/p/UNA-Et-Wolkite-University-chapter-100091544940861/" target="_blank" rel="noopener noreferrer" class="hover:text-unBlue transition-colors">Facebook Page</a></li>
+            <li><a href="mailto:infounaet_wku@gmail.com" class="hover:text-unBlue transition-colors">infounaet_wku@gmail.com</a></li>
+            <li><a href="https://www.unaet.org/our-work/" target="_blank" rel="noopener noreferrer" class="hover:text-unBlue transition-colors">UNA-Ethiopia (WFUNA Member)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>&copy; 2027 UNA-ET Wolkite University UN Charter Club. All rights reserved.</div>
+        <div>Turning Global Commitments into Local Action</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Detail Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-unNavyDark/70 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl overflow-hidden animate-fade-in">
+      <div class="bg-unNavy px-6 py-4 flex items-center justify-between">
+        <div>
+          <div id="modalTag" class="text-[11px] font-bold uppercase tracking-widest text-unBlue"></div>
+          <h3 id="modalTitle" class="font-display font-bold text-lg sm:text-xl text-white"></h3>
+        </div>
+        <button onclick="closeModal()" aria-label="Close modal" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="modalBody" class="p-6 text-sm text-slate-600 leading-relaxed space-y-4"></div>
+      <div class="px-6 py-4 bg-iceGray border-t border-slate-200 flex justify-end">
+        <button onclick="closeModal()" class="px-5 py-2 rounded-lg bg-unNavy text-white font-semibold text-sm hover:bg-unBlue transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // Modal Content
+    const modalContent = {
+      pillar1: {
+        tag: 'Pillar 01',
+        title: 'Program Implementation & National Initiatives',
+        body: `
+          <p>We translate global UN priorities into structured, recurring campus campaigns throughout 2027.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
+            <li><strong>12-Month SDG Series:</strong> Monthly educational posts and talks on priority SDGs (e.g., SDGs 3, 5, 6, 16).</li>
+            <li><strong>March 8 Women’s Day:</strong> Gender-Based Violence (GBV) panel and Women’s Leadership session.</li>
+            <li><strong>April Health &amp; Earth Days:</strong> Healthcare leaders training plus an Essay &amp; Photography competition.</li>
+            <li><strong>June Webinars:</strong> Environment campaign, civic tech, and countering hate speech &amp; disinformation.</li>
+            <li><strong>Sep–Dec Rights &amp; Inclusion:</strong> Peace Day dialogue, Orange the World (Nov–Dec), Disability Day, Volunteer Visit &amp; Inclusion Walk.</li>
+          </ul>
+        `
+      },
+      pillar2: {
+        tag: 'Pillar 02',
+        title: 'Oversight & Support to Youth Chapters',
+        body: `
+          <p>Operating Wolkite University as a disciplined, sustainable, and welcoming student chapter.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
+            <li><strong>9-Team Governance:</strong> Clear mandates, monthly coordination meetings, and transparent reporting.</li>
+            <li><strong>Recruitment Drives:</strong> Main onboarding in February and September with team placement.</li>
+            <li><strong>Wellness &amp; Culture:</strong> Saturday Stay Healthy aerobics, biweekly Dawn Book Club, and alternating Movie/Trivia Nights.</li>
+            <li><strong>Jul–Aug Online Break Series:</strong> Digital Literacy (LinkedIn, AI, Canva, Google Workspace) and Career Masterclass.</li>
+          </ul>
+        `
+      },
+      pillar3: {
+        tag: 'Pillar 03',
+        title: 'UN Agency Liaison & Strategic Partnerships',
+        body: `
+          <p>Building formal bridges between WKU students, national programmes, partner clubs, and sponsors.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
+            <li><strong>UNA-ET National Alignment:</strong> Direct coordination for UN Day (Oct 24), UNGA, and national youth opportunities.</li>
+            <li><strong>1-Page Partner MoUs:</strong> Clear agreements on shared budgets, equal branding, and delegate quotas.</li>
+            <li><strong>Sponsor Visibility:</strong> Featured ‘Meet Our Sponsor’ spotlights, banner logos, and Annual Report recognition.</li>
+            <li><strong>May UN Office Visit:</strong> Educational exposure visit subject to funding and transport approval.</li>
+          </ul>
+        `
+      },
+      flagshipMun: {
+        tag: 'Flagship Pipeline 01',
+        title: 'National Model United Nations Conference',
+        body: `
+          <p>A step-by-step diplomacy pipeline preparing WKU students for national-level MUN conferences.</p>
+          <div class="space-y-2 pt-2">
+            <div class="p-3 rounded-lg bg-iceGray border border-slate-200"><strong>Weekly Drills:</strong> Debate &amp; MUN practice sessions during teaching weeks.</div>
+            <div class="p-3 rounded-lg bg-iceGray border border-slate-200"><strong>March Training:</strong> Formal onboarding on rules of procedure &amp; resolution drafting.</div>
+            <div class="p-3 rounded-lg bg-iceGray border border-slate-200"><strong>May Simulation:</strong> Full-day internal campus MUN conference.</div>
+            <div class="p-3 rounded-lg bg-iceGray border border-slate-200"><strong>November Joint MUN:</strong> Co-hosted flagship conference under a signed MoU.</div>
+          </div>
+        `
+      },
+      flagshipYv4c: {
+        tag: 'Flagship Pipeline 02',
+        title: 'Youth Voice 4 Change',
+        body: `
+          <p>Strengthening youth civic engagement, media literacy, and inclusive dialogue.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
+            <li><strong>June Civic Tech &amp; Media Literacy:</strong> Online sessions on responsible advocacy and countering hate speech.</li>
+            <li><strong>August ‘The Table’ Dialogue:</strong> Peer-to-peer online forum on youth leadership and citizenship.</li>
+            <li><strong>September Peace &amp; UNGA Discussion:</strong> Connecting global General Assembly priorities to campus governance.</li>
+          </ul>
+        `
+      },
+      flagshipAunyd: {
+        tag: 'Flagship Pipeline 03',
+        title: 'African UN Youth Delegates Program (AUNYD)',
+        body: `
+          <p>Equipping top WKU student leaders to compete for regional and global youth delegate roles.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700">
+            <li><strong>Info Briefings:</strong> Dedicated AUNYD sessions on August 12 (Youth Day) and October 24 (UN Day).</li>
+            <li><strong>April Research Methods Webinar:</strong> Building policy brief and analytical writing skills.</li>
+            <li><strong>July Digital Literacy Series:</strong> LinkedIn, AI tools, Canva, and Google Workspace.</li>
+            <li><strong>August Career Masterclass:</strong> CV polishing, public speaking, and alumni mentorship.</li>
+          </ul>
+        `
+      }
+    };
+
+    const modal = document.getElementById('detailModal');
+    const modalTag = document.getElementById('modalTag');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+
+    function openModal(key) {
+      const data = modalContent[key];
+      if (!data) return;
+      modalTag.textContent = data.tag;
+      modalTitle.textContent = data.title;
+      modalBody.innerHTML = data.body;
+      modal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // 9 Operational Teams Directory
+    const teamsData = [
+      { name: 'Executives', category: 'operations', mandate: 'Governance, strategy, cross-team coordination, and leadership transitions.', deliverable: 'Monthly meetings, ratified reports & Best Team Head awards.' },
+      { name: 'Model UN (MUN)', category: 'programs', mandate: 'Diplomacy, country research, and resolution-writing skills.', deliverable: 'Weekly drills, March training, May simulation & Nov Joint MUN.' },
+      { name: 'Debate', category: 'programs', mandate: 'Critical thinking, public speaking, and structured argumentation.', deliverable: 'Weekly Parliamentary/Oxford debates & Sep Peace/UNGA dialogue.' },
+      { name: 'SDG Team', category: 'programs', mandate: 'Campus advocacy anchored in the 17 UN Sustainable Development Goals.', deliverable: '12 monthly SDG features, Women’s Day & Orange the World.' },
+      { name: 'Innovation', category: 'programs', mandate: 'Digital literacy, research methods, and civic-tech readiness.', deliverable: 'Research webinar (Apr), Civic Tech (Jun) & July Online Series.' },
+      { name: 'Event Management', category: 'operations', mandate: 'Venue bookings, AV setup, registration desks, and crowd flow.', deliverable: 'Saturday Stay Healthy aerobics & alternating Movie/Trivia Nights.' },
+      { name: 'Project Management', category: 'operations', mandate: 'Recurring non-event programs, competitions, and M&E reporting.', deliverable: 'Biweekly Dawn Book Club, Essay/Photo contest & semester reports.' },
+      { name: 'Social Media & Comms', category: 'operations', mandate: 'Visual identity, poster customization, photography, and storytelling.', deliverable: '48-hr event photo recaps, Meet the Team & Sponsor spotlights.' },
+      { name: 'Finance & Partnership/PR', category: 'operations', mandate: 'Budgets, receipts, sponsorships, MoUs, and UNA-ET liaison.', deliverable: 'Itemized Q1–Q4 budgets, 1–2 partner MoUs & UNA-ET coordination.' }
+    ];
+
+    const teamsGrid = document.getElementById('teamsGrid');
+
+    function renderTeams(filter = 'all') {
+      const filtered = filter === 'all' ? teamsData : teamsData.filter(t => t.category === filter);
+      teamsGrid.innerHTML = filtered.map((team, idx) => `
+        <div class="bg-iceGray/70 rounded-2xl border border-slate-200 p-6 hover:border-unBlue hover:bg-white hover:shadow-card transition-all animate-fade-in">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-bold text-unBlue uppercase tracking-wider">Team 0${idx + 1}</span>
+            <span class="w-2.5 h-2.5 rounded-full ${team.category === 'programs' ? 'bg-unBlue' : 'bg-unNavy'}"></span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-unNavy mb-2">${team.name}</h3>
+          <p class="text-sm text-slate-600 mb-4 leading-relaxed">${team.mandate}</p>
+          <div class="pt-3 border-t border-slate-200/80 text-xs text-slate-700">
+            <span class="font-semibold text-unNavy">2027 Deliverable:</span> ${team.deliverable}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.team-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.team-filter-btn').forEach(b => {
+          b.classList.remove('bg-unNavy', 'text-white');
+          b.classList.add('bg-iceGray', 'text-slate-700');
+        });
+        btn.classList.add('bg-unNavy', 'text-white');
+        btn.classList.remove('bg-iceGray', 'text-slate-700');
+        renderTeams(btn.dataset.filter);
+      });
+    });
+
+    // Tabbed 2027 Quarterly Roadmap
+    const roadmapData = {
+      Q1: [
+        { month: 'January', badge: 'Education Day • Jan 24', badgeStyle: 'bg-sky-50 text-unBlue', lead: 'Executives, Finance & PR', desc: 'Annual planning and budget ratification, partner/sponsor outreach, MoU drafting, and pre-exam team heads meeting.' },
+        { month: 'February', badge: 'Recruitment Drive', badgeStyle: 'bg-slate-100 text-slate-700', lead: 'Executives, Social Media, Events', desc: 'Campus-wide Join Us campaign, placement into the 9 operational teams, orientation, and Meet the Team rollout.' },
+        { month: 'March', badge: 'Women’s Day • Mar 8', badgeStyle: 'bg-sky-50 text-unBlue', lead: 'SDG, MUN, Event Mgmt', desc: 'Gender-Based Violence (GBV) panel, Women’s Leadership session, and formal launch of weekly MUN Training Sessions.' }
+      ],
+      Q2: [
+        { month: 'April', badge: 'Health (7) & Earth (22)', badgeStyle: 'bg-sky-50 text-unBlue', lead: 'SDG, Project Mgmt, Innovation', desc: 'Healthcare leaders training, Essay & Photography competition, and online Research Methods webinar (AUNYD prep).' },
+        { month: 'May', badge: 'Flagship Simulation', badgeStyle: 'bg-unNavy text-white', lead: 'MUN, PR, Event Mgmt', desc: 'Full-day Internal MUN Simulation, Diplomacy in Practice live session, and UN Office Visit (if funded).' },
+        { month: 'June', badge: 'Env (5) & Hate Speech (18)', badgeStyle: 'bg-sky-50 text-unBlue', lead: 'SDG, Innovation, Project Mgmt', desc: 'Environment campaign, Civic Tech & Media Literacy webinars (Youth Voice 4 Change), and Mid-Year Report before exams.' }
+      ],
+      Q3: [
+        { month: 'July (Online)', badge: 'Long Break • Online', badgeStyle: 'bg-emerald-50 text-emerald-700', lead: 'Innovation, Social Media', desc: 'Online Digital Literacy Training series covering LinkedIn optimization, AI tools, Canva, and Google Workspace.' },
+        { month: 'August (Online)', badge: 'Youth Day • Aug 12', badgeStyle: 'bg-emerald-50 text-emerald-700', lead: 'Executives, Project Mgmt', desc: 'Online Career Masterclass, AUNYD info briefing, ‘The Table’ youth dialogue, and executive strategic planning.' },
+        { month: 'September', badge: 'Peace Day • Sep 21', badgeStyle: 'bg-sky-50 text-unBlue', lead: 'Executives, Debate, Social Media', desc: 'Ethiopian New Year greeting, Open Positions recruitment call, Peace Dialogue, and UNGA discussion.' }
+      ],
+      Q4: [
+        { month: 'October', badge: 'UN Day • Oct 24', badgeStyle: 'bg-unNavy text-white', lead: 'Executives, Social Media, MUN', desc: 'Flagship UN Day Celebration, documentary screening, AUNYD briefing, Meet the New President, and Joint MUN applications.' },
+        { month: 'November', badge: '16 Days • Starts Nov 25', badgeStyle: 'bg-orange-50 text-orangeActivism', lead: 'MUN, SDG, Partnership/PR', desc: 'Main Joint MUN Conference with a partner club under a signed MoU, plus launch of Orange the World: Break Your Silence.' },
+        { month: 'December', badge: 'Inclusion & Awards', badgeStyle: 'bg-orange-50 text-orangeActivism', lead: 'Events, SDG, Executives, Finance', desc: 'Volunteer Visit, Inclusion Walk (Dec 3/5/10), human rights film screening, Annual Awards, 2027 Report & sponsor thanks.' }
+      ]
+    };
+
+    const quarterContent = document.getElementById('quarterContent');
+
+    function renderQuarter(q = 'Q1') {
+      quarterContent.innerHTML = roadmapData[q].map(item => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-card animate-fade-in flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="font-display font-bold text-xl text-unNavy">${item.month}</h3>
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${item.badgeStyle} whitespace-nowrap">${item.badge}</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-grow">${item.desc}</p>
+          <div class="pt-3 border-t border-slate-100 text-xs text-slate-500">
+            <span class="font-semibold text-unNavy">Lead:</span> ${item.lead}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.quarter-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.quarter-tab').forEach(t => {
+          t.classList.remove('bg-unNavy', 'text-white');
+          t.classList.add('text-slate-600');
+        });
+        tab.classList.add('bg-unNavy', 'text-white');
+        tab.classList.remove('text-slate-600');
+        renderQuarter(tab.dataset.quarter);
+      });
+    });
+
+    // Inquiry Form Submission
+    const joinForm = document.getElementById('joinForm');
+    const formSuccess = document.getElementById('formSuccess');
+
+    joinForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formSuccess.classList.remove('hidden');
+      joinForm.reset();
+    });
+
+    // Initialize Dynamic Sections
+    renderTeams('all');
+    renderQuarter('Q1');
+  </script>
+</body>
+</html>
